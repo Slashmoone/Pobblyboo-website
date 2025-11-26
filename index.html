@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PobblyBoo — Pastel Ocean Kingdom</title>
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+  body{
+    background:#dff6ff;
+    color:#263449;
+    overflow-x:hidden;
+  }
+
+  /* OCEAN BACKGROUND GRADIENT */
+  .ocean-bg{
+    background:linear-gradient(to bottom,#b9e6fa,#d7c9ff,#f6dfff);
+  }
+
+  /* HEADER */
+  header{
+    width:100%;
+    padding:18px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;left:0;
+    background:rgba(255,255,255,0.35);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(255,255,255,.4);
+    z-index:50;
+  }
+  header img{height:52px;}
+  header h1{font-size:22px;font-weight:800;color:#364661;}
+
+  /* HERO SECTION */
+  .hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding-top:100px;
+    background:url('ocean-light.png') center/cover no-repeat,linear-gradient(to bottom,#aee9ff,#e6ceff);
+    position:relative;
+  }
+  .hero img{
+    width:240px;
+    animation:float 4s ease-in-out infinite;
+  }
+  @keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-14px);}
+    100%{transform:translateY(0);}
+  }
+  .tagline{
+    margin-top:22px;
+    font-size:30px;
+    font-weight:800;
+    color:#2d3d59;
+    mix-blend-mode:overlay;
+  }
+  .subtitle{
+    max-width:550px;
+    margin-top:14px;
+    font-size:18px;
+    opacity:.9;
+    color:#2a4054;
+  }
+
+  /* ABOUT KINGDOM */
+  .section{
+    padding:130px 20px;
+    text-align:center;
+  }
+  .section h2{
+    font-size:42px;
+    font-weight:800;
+    color:#394261;
+    margin-bottom:16px;
+  }
+  .section p{
+    font-size:19px;
+    max-width:750px;
+    margin:auto;
+    line-height:1.7;
+    opacity:.85;
+  }
+
+  /* SOCIAL PEARLS */
+  .pearls{
+    margin-top:55px;
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+  .pearls a{
+    background:linear-gradient(to bottom,#ffffffbd,#cdf3ff);
+    padding:17px 32px;
+    border-radius:40px;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+    font-size:17px;
+    text-decoration:none;
+    font-weight:700;
+    color:#2a4566;
+    border:1px solid rgba(255,255,255,.7);
+    transition:.28s;
+  }
+  .pearls a:hover{transform:translateY(-8px) scale(1.06);}
+
+  footer{
+    text-align:center;
+    padding:60px 0;
+    opacity:.6;
+    font-size:15px;
+  }
+</style>
+
+</head>
+<body class="ocean-bg">
+
+<header>
+    <img src="logo.png" alt="PobblyBoo Logo">
+    <h1>PobblyBoo</h1>
+</header>
+
+<section class="hero">
+    <img src="logo.png" alt="Pobbly Head Bubble">
+    <div class="tagline">Small spark, big boom — Pobbly Boo!</div>
+    <div class="subtitle">Welcome to the Pastel Ocean Kingdom where pearls glow and little magic bubbles come alive.</div>
+</section>
+
+<section class="section">
+    <h2>🫧 About PobblyBoo</h2>
+    <p>
+      Deep under the pastel sea, inside a hidden bubble kingdom,
+      lives PobblyBoo — a tiny spark of joy with big dreamy magic.
+      One shimmering pearl changed everything. Now the ocean wakes,
+      the corals bloom brighter, and new stories are ready to rise.
+    </p>
+
+    <div class="pearls">
+        <a href="https://x.com/pobblyboo" target="_blank">X (Twitter)</a>
+        <a href="https://youtube.com/@pobblyboo" target="_blank">YouTube</a>
+        <a href="https://tiktok.com/@pobblyboo" target="_blank">TikTok</a>
+        <a href="https://warpcast.com/pobblyboo" target="_blank">Farcaster</a>
+    </div>
+</section>
+
+<footer>
+  © 2025 PobblyBoo Ocean Kingdom
+</footer>
+
+</body>
+</html>
+
